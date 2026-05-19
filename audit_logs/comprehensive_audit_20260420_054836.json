@@ -1,0 +1,70 @@
+{
+  "metadata": {
+    "report_generated": "2026-04-20T05:48:36.730050",
+    "report_version": "1.0.0",
+    "system_version": "Silent Drift Monitor v1.0"
+  },
+  "model_info": {
+    "engine": "StreamingInferenceEngine",
+    "monitoring_mode": "Output-Only",
+    "label_free": true
+  },
+  "current_metrics": {
+    "drift_scores": {
+      "kl_divergence": 0.027999663030984133,
+      "psi": 0.02380188650803674,
+      "wasserstein": 0.004861691930735171,
+      "composite_score": 0.3424768388737292
+    },
+    "confidence_metrics": {
+      "mean_confidence": 0.9096952433445453,
+      "confidence_variance": 0.014591375944737014,
+      "low_confidence_mass": 0.0
+    },
+    "entropy_metrics": {
+      "mean_entropy": 0.220883650351388,
+      "entropy_slope": -0.00018750192738220436,
+      "entropy_shock_detected": false
+    }
+  },
+  "system_configuration": {
+    "window_size": 200,
+    "reference_size": 200,
+    "sensitivity": 5,
+    "weights": {
+      "output": 0.4,
+      "confidence": 0.2,
+      "entropy": 0.2,
+      "stability": 0.2
+    }
+  },
+  "slice_analysis": {
+    "total_slices": 1,
+    "slice_metrics": {
+      "confidence>0.7": {
+        "kl_divergence": 1.2526004873145968,
+        "psi": 1.3345100907392515,
+        "wasserstein": 0.01937294916747242,
+        "mean_confidence": 0.9414378659042438,
+        "slice_size": 180,
+        "entropy": 0.0
+      }
+    }
+  },
+  "alerts": {
+    "active_count": 0,
+    "alerts": []
+  },
+  "compliance": {
+    "labels_used": false,
+    "retraining_performed": false,
+    "blocking_actions": false,
+    "audit_trail_maintained": true
+  },
+  "recommendations": [
+    "Continue monitoring slice-level metrics",
+    "Review reference window update strategy",
+    "Investigate high-drift features",
+    "Maintain current sensitivity settings"
+  ]
+}

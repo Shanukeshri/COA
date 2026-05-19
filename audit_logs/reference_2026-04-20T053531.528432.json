@@ -1,0 +1,9 @@
+{
+  "reason": "cold_start",
+  "old_reference_id": null,
+  "new_reference_id": 1736522643568,
+  "metrics": null,
+  "strategy": "freeze",
+  "timestamp": "2026-04-20T05:35:31.528432",
+  "id": "b65c5d6a-a5a4-4f1c-8de3-661d5aad0012"
+}

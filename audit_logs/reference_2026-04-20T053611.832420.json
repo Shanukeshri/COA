@@ -1,0 +1,14 @@
+{
+  "reason": "freeze_on_drift",
+  "old_reference_id": 1736522869808,
+  "new_reference_id": null,
+  "metrics": {
+    "kl": 0.7724229910460411,
+    "psi": 1.7236187654019455,
+    "low_conf_mass": 0.0,
+    "entropy_slope": 3.296673779770187e-05
+  },
+  "strategy": "freeze",
+  "timestamp": "2026-04-20T05:36:11.832420",
+  "id": "08d3e6fc-3ecd-49de-af16-d0397c5f9343"
+}

@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-04-20T06:10:45.782693",
+  "model_info": {
+    "engine": "StreamingInferenceEngine",
+    "version": "1.0.0"
+  },
+  "metrics": {
+    "kl_divergence": 0.0973670876919762,
+    "psi": 0.24289062517272406,
+    "wasserstein": 0.00618664867807214,
+    "composite_score": 0.2846944978078779,
+    "mean_confidence": 0.9198387135878549,
+    "mean_entropy": 0.1980921274976696
+  },
+  "configuration": {
+    "window_size": 461,
+    "reference_size": 115,
+    "sensitivity": 5
+  },
+  "compliance": {
+    "labels_used": false,
+    "retraining_performed": false,
+    "blocking_actions": false
+  },
+  "alerts": []
+}
